@@ -1,3 +1,5 @@
+# Länk till inspelningen: https://drive.google.com/drive/folders/19klOCc2bu-wcpuF41J7ADP50chPW3QnD?usp=sharing
+
 # Svar på frågor:
 
 ## 1. Felsökning: Ett fel eller problem du stötte på (i Logcat, i bygget eller i appens beteende) och hur du löste de.
